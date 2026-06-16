@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <!-- bootstrap ccs CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <!-- bootstrap js cdn -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+  <!-- font awesome cdn -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+</head>
+
+<body>
+  <!-- <link rel="stylesheet" href="index.css"> -->
+
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#"><i class="fa-solid fa-laptop"></i></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#about">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#con">Contact</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " href="#ser">services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " href="#gal">Gallery</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " href="#loc">location</a>
+          </li>
+        </ul>
+      </div>
+      <li class="nav-item">
+        <a class="nav-link " href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+      </li>
+    </div>
+  </nav>
+  <!-- about starts -->
+  <section class="py-5" style="background: linear-gradient(135deg, #667eea, #764ba2); color:white;">
+
+    <div class="container">
+      <div id="about" class="row gx-4 align-items-center justify-content-between">
+
+        <div class="col-md-5 order-2 order-md-1">
+          <div class="mt-5 mt-md-0 p-4 rounded" style="background: rgba(255,255,255,0.1);">
+
+            <span style="color:#FFD700; font-weight:bold;">
+              ✨ Our Story
+            </span>
+
+            <h2 class="display-5 fw-bold">
+              💻 About Laptop Space
+            </h2>
+
+            <p class="lead">
+              Laptop Space is your trusted destination for high-quality laptops from top brands like HP, Dell, ASUS, and
+              Lenovo.
+            </p>
+
+            <p class="lead">
+              We provide the latest technology at affordable prices with excellent customer support and reliable
+              service.
+            </p>
+
+          </div>
+        </div>
+
+        <div class="col-md-6 offset-md-1 order-1 order-md-2">
+          <div class="row gx-2 gx-lg-3">
+
+
+
+            <div class="col-12">
+              <div class="mb-2">
+                <img class="img-fluid rounded-3" src="https://m.media-amazon.com/images/I/510uTHyDqGL._AC_UF1000,1000_QL80_.jpg"
+                  style=" width: 500px; box-shadow:0 5px 15px rgba(0,0,0,0.4);">
+              </div>
+            </div>
+
+
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+  <br><br>
+  <!-- about end -->
+
+<!-- gallery starts -->
+ <!-- Gallery -->
+<div class="row">
+  <div id="gal" class="col-lg-4 col-md-12 mb-4 mb-lg-0">
+    <img
+      src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvxTSom0lxRTqslPSgSf8OraA9d9vU_LO_rbxDWesx2tq6JJ5avoMH_dU&s"
+      class="w-100 shadow-1-strong rounded mb-4"
+      alt="Boat on Calm Water"
+    />
+
+    <img
+      src="data:image/jpeg;base64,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"
+      class="w-100 shadow-1-strong rounded mb-4"
+      alt="Wintry Mountain Landscape"
+    />
+  </div>
+
+  <div class="col-lg-4 mb-4 mb-lg-0">
+    <img
+      src="data:image/jpeg;base64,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"
+      class="w-100 shadow-1-strong rounded mb-4"
+      alt="Mountains in the Clouds"
+    />
+
+    <img
+      src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiYfkk67-i-PgWLlZvexA5YzsH126UajY-xamggc6xmb-L-GSCadKxYik&s"
+      class="w-100 shadow-1-strong rounded mb-4"
+      alt="Boat on Calm Water"
+    />
+  </div>
+
+  <div class="col-lg-4 mb-4 mb-lg-0">
+    <img height="400px"
+      src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTi0XeQGMw8xQaUFlba0r9V8CpHBoqtCR27A&s"
+      class="w-100 shadow-1-strong rounded mb-4"
+      alt="Waves at Sea"
+    />
+
+    <img
+      src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm8hoWJlvx2AMveqjJV71UGf-gJltJnI-6pA&s"
+      class="w-100 shadow-1-strong rounded mb-4"
+      alt="Yosemite National Park"
+    />
+  </div>
+</div>
+<!-- Gallery -->
+ <!-- gallery ends -->
+  
+
+
+
+  <!-- Hero Section -->
+ <section class="hero" style="background: linear-gradient(135deg, #0f172a, #1e3a8a, #06b6d4); padding: 100px 20px; color: white;">
+    <div class="container text-center">
+        <h1>Powerful Laptops For Every Need</h1>
+        <p>Explore the best laptops with latest features.</p>
+        <button class="btn btn-warning">Shop Now</button>
+    </div>
+</section>
+
+<h2 style="text-align: center; font-family: monospace; color: #764ba2;">
+    Featured Laptop
+</h2>
+  <div class="row">
+    <div class="card m-3" style="width: 18rem;">
+      <img
+        src="data:image/jpeg;base64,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"
+        class="card-img-top" alt="...">
+      <div class="card-body ">
+        <h5 class="card-title">HP pavilion 15</h5>
+        <p class="card-text">Intel Core i5|16 GB RAM|512 GB SSD</p>
+        <p class="card-text">Rs.55,000</p>
+
+        <a href="#" class="btn btn-primary">Buy Now</a>
+      </div>
+
+    </div>
+    <div class="card m-3" style="width: 18rem;">
+      <img
+        src="data:image/jpeg;base64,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"
+        class="card-img-top" alt="...">
+      <div class="card-body ">
+        <h5 class="card-title">Dell Inspiron 14</h5>
+        <p class="card-text">Intel Core i5|16 GB RAM|512 GB SSD</p>
+        <p class="card-text">Rs.45,000</p>
+        <a href="#" class="btn btn-primary">Buy Now</a>
+      </div>
+
+    </div>
+    <div class="card m-3" style="width: 18rem;">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoRzSrkpmPu6dsGj8F2TJblhjJNaSflbN3IQ&s"
+        class="card-img-top" alt="...">
+      <div class="card-body ">
+        <h5 class="card-title">ASUS vivibook 15</h5>
+        <p class="card-text">Intel Core i5|16 GB RAM|512 GB SSD</p>
+        <p class="card-text">Rs.60,000</p>
+        <a href="#" class="btn btn-primary">Buy Now</a>
+      </div>
+
+    </div>
+    <div class="card m-3" style="width: 18rem;">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgaN_ROEt0st83ONJg2UkBwTL12hb69mt06A&s"
+        class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Lenovo ideapad 3</h5>
+        <p class="card-text">Intel Core i5|16 GB RAM|512 GB SSD</p>
+        <p class="card-text">Rs.40,000</p>
+        <a href="#" class="btn btn-primary">Buy Now</a>
+      </div>
+
+
+
+    </div>
+    <section class="container text-center my-5">
+      <h2 style="background-color: antiquewhite">Our Services</h2>
+      <div class="row">
+
+        <div id="ser" class="col-md-4">
+          <h4>🚚 Free Delivery</h4>
+          <p>Fast and free delivery on all laptops.</p>
+        </div>
+
+        <div class="col-md-4">
+          <h4>🛠 Warranty Support</h4>
+          <p>1 Year Warranty on selected laptops.</p>
+        </div>
+
+        <div class="col-md-4">
+          <h4>💳 Easy Payment</h4>
+          <p>EMI and online payment options available.</p>
+        </div>
+
+      </div>
+    </section>
+  </div>
+  <!-- Footer -->
+  <!-- Footer 14 - Bootstrap Brain Component -->
+  <footer class="py-3 py-md-5 py-xl-6">
+    <!-- Widgets - Bootstrap Brain Component -->
+    <section class="pb-5 pb-md-6 pb-xl-8">
+      <div container>
+        <div class="row gy-3">
+          <div class="col-6 col-sm-4 col-lg-2">
+            <div class="link-wrapper">
+              <h4 class="mb-3 fw-bold fs-6">Mission</h4>
+              <ul class="m-0 list-unstyled">
+                <li class="mb-1">
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-75-hover link-underline-opacity-100-hover link-offset-1 link-dark">
+                    Our Values
+                  </a>
+                </li>
+                <li class="mb-1">
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-75-hover link-underline-opacity-100-hover link-offset-1 link-dark">
+                    Sustainability Efforts
+                  </a>
+                </li>
+                <li class="mb-1">
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-75-hover link-underline-opacity-100-hover link-offset-1 link-dark">
+                    CSR Initiatives
+                  </a>
+                </li>
+                <li class="mb-1">
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-75-hover link-underline-opacity-100-hover link-offset-1 link-dark">
+                    Environmental Impact
+                  </a>
+                </li>
+                <li class="mb-1">
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-75-hover link-underline-opacity-100-hover link-offset-1 link-dark">
+                    Community Outreach
+                  </a>
+                </li>
+                <li class="mb-1">
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-75-hover link-underline-opacity-100-hover link-offset-1 link-dark">
+                    Diversity & Inclusion
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-6 col-sm-4 col-lg-2">
+            <div class="link-wrapper">
+              <h4 class="mb-3 fw-bold fs-6">Products</h4>
+              <ul class="m-0 list-unstyled">
+                <li class="mb-1">
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-75-hover link-underline-opacity-100-hover link-offset-1 link-dark">
+                    Product Catalog
+                  </a>
+                </li>
+                <li class="mb-1">
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-75-hover link-underline-opacity-100-hover link-offset-1 link-dark">
+                    New Arrivals
+                  </a>
+                </li>
+                <li class="mb-1">
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-75-hover link-underline-opacity-100-hover link-offset-1 link-dark">
+                    Best Sellers
+                  </a>
+                </li>
+                <li class="mb-1">
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-75-hover link-underline-opacity-100-hover link-offset-1 link-dark">
+                    Product Reviews
+                  </a>
+                </li>
+                <li class="mb-1">
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-75-hover link-underline-opacity-100-hover link-offset-1 link-dark">
+                    Product Comparison
+                  </a>
+                </li>
+                <li class="mb-1">
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-75-hover link-underline-opacity-100-hover link-offset-1 link-dark">
+                    Request a Demo
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-6 col-sm-4 col-lg-2">
+            <div class="link-wrapper">
+              <h4 class="mb-3 fw-bold fs-6">Services</h4>
+              <ul class="m-0 list-unstyled">
+                <li class="mb-1">
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-75-hover link-underline-opacity-100-hover link-offset-1 link-dark">
+                    Offerings
+                  </a>
+                </li>
+                <li class="mb-1">
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-75-hover link-underline-opacity-100-hover link-offset-1 link-dark">
+                    Packages
+                  </a>
+                </li>
+                <li class="mb-1">
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-75-hover link-underline-opacity-100-hover link-offset-1 link-dark">
+                    Service Areas
+                  </a>
+                </li>
+                <li class="mb-1">
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-75-hover link-underline-opacity-100-hover link-offset-1 link-dark">
+                    Pricing
+                  </a>
+                </li>
+                <li class="mb-1">
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-75-hover link-underline-opacity-100-hover link-offset-1 link-dark">
+                    Testimonials
+                  </a>
+                </li>
+                <li class="mb-1">
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-75-hover link-underline-opacity-100-hover link-offset-1 link-dark">
+                    Request a Quote
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-6 col-sm-4 col-lg-2">
+            <div class="link-wrapper">
+              <h4 class="mb-3 fw-bold fs-6">Information</h4>
+              <ul class="m-0 list-unstyled">
+                <li class="mb-1">
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-50-hover link-underline-opacity-100-hover link-offset-1 link-dark">
+                    Blog
+                  </a>
+                </li>
+                <li class="mb-1">
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-50-hover link-underline-opacity-100-hover link-offset-1 link-dark">
+                    Resources
+                  </a>
+                </li>
+                <li class="mb-1">
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-50-hover link-underline-opacity-100-hover link-offset-1 link-dark">
+                    Case Studies
+                  </a>
+                </li>
+                <li class="mb-1">
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-75-hover link-underline-opacity-100-hover link-offset-1 link-dark">
+                    Whitepapers
+                  </a>
+                </li>
+                <li>
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-75-hover link-underline-opacity-100-hover link-offset-1 link-dark">
+                    Guides & Tutorials
+                  </a>
+                </li>
+                <li>
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-75-hover link-underline-opacity-100-hover link-offset-1 link-dark">
+                    Infographics
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-6 col-sm-4 col-lg-2">
+            <div class="link-wrapper">
+              <h4 class="mb-3 fw-bold fs-6">Support</h4>
+              <ul class="m-0 list-unstyled">
+                <li class="mb-1">
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-50-hover link-underline-opacity-100-hover link-offset-1 link-dark">
+                    Help Center
+                  </a>
+                </li>
+                <li class="mb-1">
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-50-hover link-underline-opacity-100-hover link-offset-1 link-dark">
+                    FAQ
+                  </a>
+                </li>
+                <li class="mb-1">
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-50-hover link-underline-opacity-100-hover link-offset-1 link-dark">
+                    Troubleshooting
+                  </a>
+                </li>
+                <li class="mb-1">
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-75-hover link-underline-opacity-100-hover link-offset-1 link-dark">
+                    Report a Problem
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-6 col-sm-4 col-lg-2">
+            <div class="link-wrapper">
+              <h4 class="mb-3 fw-bold fs-6">Connect</h4>
+              <ul class="m-0 list-unstyled">
+                <li class="mb-1">
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-50-hover link-underline-opacity-100-hover link-offset-1 link-dark">
+                    Social Media
+                  </a>
+                </li>
+                <li class="mb-1">
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-50-hover link-underline-opacity-100-hover link-offset-1 link-dark">
+                    Live Chat
+                  </a>
+                </li>
+                <li class="mb-1">
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-50-hover link-underline-opacity-100-hover link-offset-1 link-dark">
+                    Feedback
+                  </a>
+                </li>
+                <li class="mb-1">
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-75-hover link-underline-opacity-100-hover link-offset-1 link-dark">
+                    Newsletter
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Logo & SM - Bootstrap Brain Component -->
+    <div class="pb-3">
+      <div class="container">
+        <div class="row gy-3 align-items-center">
+          <div class="col-12 col-sm-6">
+            <div class="footer-logo-wrapper text-center text-sm-start">
+              <a href="#!">
+                <img src="./assets/img/bsb-logo.svg" alt="BootstrapBrain Logo" width="141" height="46">
+              </a>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6">
+            <div class="social-media-wrapper">
+              <ul class="m-0 list-unstyled d-flex justify-content-center justify-content-sm-end gap-2">
+                <li>
+                  <a href="#!" class="btn btn-dark bsb-btn-circle bsb-btn-circle-sm link-opacity-75-hover link-light">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                      class="bi bi-facebook" viewBox="0 0 16 16">
+                      <path
+                        d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951" />
+                    </svg>
+                  </a>
+                </li>
+                <li>
+                  <a href="#!" class="btn btn-dark bsb-btn-circle bsb-btn-circle-sm link-opacity-75-hover link-light">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                      class="bi bi-twitter-x" viewBox="0 0 16 16">
+                      <path
+                        d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+                    </svg>
+                  </a>
+                </li>
+                <li>
+                  <a href="#!" class="btn btn-dark bsb-btn-circle bsb-btn-circle-sm link-opacity-75-hover link-light">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                      class="bi bi-linkedin" viewBox="0 0 16 16">
+                      <path
+                        d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z" />
+                    </svg>
+                  </a>
+                </li>
+                <li>
+                  <a href="#!" class="btn btn-dark bsb-btn-circle bsb-btn-circle-sm link-opacity-75-hover link-light">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                      class="bi bi-youtube" viewBox="0 0 16 16">
+                      <path
+                        d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100 0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z" />
+                    </svg>
+                  </a>
+                </li>
+                <li>
+                  <a href="#!" class="btn btn-dark bsb-btn-circle bsb-btn-circle-sm link-opacity-75-hover link-light">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                      class="bi bi-reddit" viewBox="0 0 16 16">
+                      <path
+                        d="M6.167 8a.83.83 0 0 0-.83.83c0 .459.372.84.83.831a.831.831 0 0 0 0-1.661m1.843 3.647c.315 0 1.403-.038 1.976-.611a.23.23 0 0 0 0-.306.213.213 0 0 0-.306 0c-.353.363-1.126.487-1.67.487-.545 0-1.308-.124-1.671-.487a.213.213 0 0 0-.306 0 .213.213 0 0 0 0 .306c.564.563 1.652.61 1.977.61zm.992-2.807c0 .458.373.83.831.83s.83-.381.83-.83a.831.831 0 0 0-1.66 0z" />
+                      <path
+                        d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.828-1.165c-.315 0-.602.124-.812.325-.801-.573-1.9-.945-3.121-.993l.534-2.501 1.738.372a.83.83 0 1 0 .83-.869.83.83 0 0 0-.744.468l-1.938-.41a.2.2 0 0 0-.153.028.2.2 0 0 0-.086.134l-.592 2.788c-1.24.038-2.358.41-3.17.992-.21-.2-.496-.324-.81-.324a1.163 1.163 0 0 0-.478 2.224q-.03.17-.029.353c0 1.795 2.091 3.256 4.669 3.256s4.668-1.451 4.668-3.256c0-.114-.01-.238-.029-.353.401-.181.688-.592.688-1.069 0-.65-.525-1.165-1.165-1.165" />
+                    </svg>
+                  </a>
+                </li>
+                <li>
+                  <a href="#!" class="btn btn-dark bsb-btn-circle bsb-btn-circle-sm link-opacity-75-hover link-light">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                      class="bi bi-dribbble" viewBox="0 0 16 16">
+                      <path fill-rule="evenodd"
+                        d="M8 0C3.584 0 0 3.584 0 8s3.584 8 8 8c4.408 0 8-3.584 8-8s-3.592-8-8-8m5.284 3.688a6.8 6.8 0 0 1 1.545 4.251c-.226-.043-2.482-.503-4.755-.217-.052-.112-.096-.234-.148-.355-.139-.33-.295-.668-.451-.99 2.516-1.023 3.662-2.498 3.81-2.69zM8 1.18c1.735 0 3.323.65 4.53 1.718-.122.174-1.155 1.553-3.584 2.464-1.12-2.056-2.36-3.74-2.551-4A7 7 0 0 1 8 1.18m-2.907.642A43 43 0 0 1 7.627 5.77c-3.193.85-6.013.833-6.317.833a6.87 6.87 0 0 1 3.783-4.78zM1.163 8.01V7.8c.295.01 3.61.053 7.02-.971.199.381.381.772.555 1.162l-.27.078c-3.522 1.137-5.396 4.243-5.553 4.504a6.82 6.82 0 0 1-1.752-4.564zM8 14.837a6.8 6.8 0 0 1-4.19-1.44c.12-.252 1.509-2.924 5.361-4.269.018-.009.026-.009.044-.017a28.3 28.3 0 0 1 1.457 5.18A6.7 6.7 0 0 1 8 14.837m3.81-1.171c-.07-.417-.435-2.412-1.328-4.868 2.143-.338 4.017.217 4.251.295a6.77 6.77 0 0 1-2.924 4.573z" />
+                    </svg>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Copyright & Links - Bootstrap Brain Component -->
+    <div>
+      <div class="container pt-3 border-top border-light-subtle">
+        <div class="row gy-3 align-items-lg-center">
+          <div class="col-12 col-lg-6 order-1 order-lg-0">
+            <div class="copyright-wrapper d-block mb-1 fs-8 text-center text-lg-start">
+              &copy; 2024. All Rights Reserved.
+            </div>
+            <div class="credit-wrapper d-block text-secondary fs-8 text-center text-lg-start">
+              Built by<a href="https://bootstrapbrain.com/" class="link-secondary text-decoration-none">
+                BootstrapBrain</a> with <span class="text-primary">&#9829;</span>
+            </div>
+          </div>
+          <div class="col-12 col-lg-6 order-0 order-lg-1">
+            <div class="link-wrapper">
+              <ul class="m-0 list-unstyled d-flex justify-content-center justify-content-lg-end gap-2 gap-md-3">
+                <li>
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-75-hover link-underline-opacity-100-hover link-offset-1 link-secondary fs-8 d-flex align-items-center pe-2 pe-md-3 bsb-sep bsb-sep-border">
+                    Shipping
+                  </a>
+                </li>
+                <li>
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-75-hover link-underline-opacity-100-hover link-offset-1 link-secondary fs-8 d-flex align-items-center pe-2 pe-md-3 bsb-sep bsb-sep-border">
+                    Refund
+                  </a>
+                </li>
+                <li>
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-75-hover link-underline-opacity-100-hover link-offset-1 link-secondary fs-8 d-flex align-items-center pe-2 pe-md-3 bsb-sep bsb-sep-border">
+                    Warranty
+                  </a>
+                </li>
+                <li>
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-75-hover link-underline-opacity-100-hover link-offset-1 link-secondary fs-8 d-flex align-items-center pe-2 pe-md-3 bsb-sep bsb-sep-border">
+                    Privacy
+                  </a>
+                </li>
+                <li>
+                  <a href="#!"
+                    class="link-underline-opacity-0 link-opacity-75-hover link-underline-opacity-100-hover link-offset-1 link-secondary fs-8 d-flex align-items-center">
+                    Security
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!--Section: Contact v.2-->
+  <section class="mb-4">
+
+    <!--Section heading-->
+    <h2 class="h1-responsive font-weight-bold text-center my-4">Contact us</h2>
+    <!--Section description-->
+    <p class="text-center w-responsive mx-auto mb-5">Do you have any questions? Please do not hesitate to contact us
+      directly. Our team will come back to you within
+      a matter of hours to help you.</p>
+
+    <div class="row">
+
+      <!--Grid column-->
+      <div class="col-md-9 mb-md-0 mb-5">
+        <form id="contact-form" name="contact-form" action="mail.php" method="POST">
+
+          <!--Grid row-->
+          <div class="row">
+
+            <!--Grid column-->
+            <div class="col-md-6">
+              <div class="md-form mb-0">
+                <input type="text" id="name" name="name" class="form-control">
+                <label for="name" class="">Your name</label>
+              </div>
+            </div>
+            <!--Grid column-->
+
+            <!--Grid column-->
+            <div class="col-md-6">
+              <div class="md-form mb-0">
+                <input type="text" id="email" name="email" class="form-control">
+                <label for="email" class="">Your email</label>
+              </div>
+            </div>
+            <!--Grid column-->
+
+          </div>
+          <!--Grid row-->
+
+          <!--Grid row-->
+          <div class="row">
+            <div class="col-md-12">
+              <div class="md-form mb-0">
+                <input type="text" id="subject" name="subject" class="form-control">
+                <label for="subject" class="">Subject</label>
+              </div>
+            </div>
+          </div>
+          <!--Grid row-->
+
+          <!--Grid row-->
+          <div class="row">
+
+            <!--Grid column-->
+            <div class="col-md-12">
+
+              <div class="md-form">
+                <textarea type="text" id="message" name="message" rows="2" class="form-control md-textarea"></textarea>
+                <label for="message">Your message</label>
+              </div>
+
+            </div>
+          </div>
+          <!--Grid row-->
+
+        </form>
+
+        <div class="text-center text-md-left">
+          <a data-mdb-ripple-init class="btn btn-primary"
+            onclick="document.getElementById('contact-form').submit();">Send</a>
+        </div>
+        <div class="status"></div>
+      </div>
+      <!--Grid column-->
+
+
+
+
+      <!--Grid column-->
+      <div id="con" class="col-md-3 text-center">
+        <ul class="list-unstyled mb-0">
+          <li><i class="fas fa-map-marker-alt fa-2x"></i>
+            <p>Rajarampuri 4th line, Kolhapur-416006</p>
+          </li>
+
+          <li><i class="fas fa-phone mt-4 fa-2x"></i>
+            <p>+ 01 234 567 89</p>
+          </li>
+
+          <li><i class="fas fa-envelope mt-4 fa-2x"></i>
+            <p>contact@mdbootstrap.com</p>
+          </li>
+        </ul>
+      </div>
+      <!--Grid column-->
+
+    </div>
+    <br><br>
+    <!-- map -->
+    <h2 text-center mb-4 p-3 rounded style="background: linear-gradient(90deg, #667eea, #764ba2);
+           color: white;
+           font-weight: bold;
+           font-size: 2rem;
+           box-shadow: 0 4px 15px rgba(0,0,0,0.3);">
+      📍 Our Location
+    </h2>
+    <iframe id="loc"
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3821.5437790012843!2d74.23681127452741!3d16.699698084074942!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc101004f04c64b%3A0xfeadc151cd6b457e!2srajarampuri%204th%20line!5e0!3m2!1sen!2sin!4v1781524224108!5m2!1sen!2sin"
+      width="2000" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <!-- end -->
+  </section>
+  <div class="container-fluid text-center py-5" style="background: linear-gradient(90deg, #000000, #434343);
+            color: #FFD700;">
+
+    <h1 style="font-size: 3rem; font-weight: bold;">
+      ✨ Thank You For Visiting ✨
+    </h1>
+
+    <p style="font-size: 1.3rem; color: white;">
+      Thank you for exploring our laptop collection.
+    </p>
+
+    <h3>💛 We Look Forward to Seeing You Again! 💛</h3>
+
+  </div>
+</body>
+
+</html>
